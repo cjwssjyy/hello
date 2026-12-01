@@ -2,15 +2,15 @@
  * weeks 是实际开课的教学周；weekday 为周一=1，…，周日=7。
  * 不要删除开头的 window.COURSE_DATA = 或最后的分号。
  * 修改方法、临时调整格式和发布步骤见 使用与维护.md。
- * 已清理第13周以前的历史安排；日语：第13—18周周日下午两次课。
+ * 已清理第14周以前的历史安排；日语：第14—18周周日下午两次课。
  */
 window.COURSE_DATA = {
   "className": "课程查询",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-11-29T20:56:47+08:00",
+  "updatedAt": "2026-12-01T17:02:04+08:00",
   "term": {
     "weekOneMonday": "2026-08-31",
-    "firstPublishedWeek": 13,
+    "firstPublishedWeek": 14,
     "lastPublishedWeek": 18,
     "note": "按提供的教务课表周次整理；第7周为10月12日至18日。节假日、补课及后续调整需由学习委员另行维护。"
   },
@@ -26,6 +26,22 @@ window.COURSE_DATA = {
     "note": "晚自习"
   },
   "courses": [
+    {
+      "id": "policy-sat",
+      "weekday": 6,
+      "weeks": [
+        14,
+        15,
+        16
+      ],
+      "start": "10:20",
+      "end": "12:00",
+      "name": "形式与政策课",
+      "kind": "理论",
+      "room": "二教B102（厚德楼）",
+      "teacher": "杜晓红",
+      "note": ""
+    },
     {
         "id":  "chem-group1-1-lab",
         "weekday":  1,
@@ -104,7 +120,7 @@ window.COURSE_DATA = {
     {
       "id": "japanese-sun-early", "weekday": 7,
       "audience": "japanese",
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "13:20", "end": "15:00",
       "name": "日语课（日语生注意）", "kind": "",
       "room": "一教B102", "teacher": "", "note": ""
@@ -112,14 +128,14 @@ window.COURSE_DATA = {
     {
       "id": "japanese-sun-late", "weekday": 7,
       "audience": "japanese",
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "15:20", "end": "16:50",
       "name": "日语课（日语生注意）", "kind": "",
       "room": "一教B102", "teacher": "", "note": ""
     },
     {
       "id": "english-group1-tue", "weekday": 2,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "08:20", "end": "10:00",
       "name": "英语课（A，B1,B4,B7,B8）", "kind": "分班课程",
       "room": "", "roomOmitted": true, "teacher": "",
@@ -127,7 +143,7 @@ window.COURSE_DATA = {
     },
     {
       "id": "english-group2-tue", "weekday": 2,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "10:20", "end": "12:00",
       "name": "英语课（B2，B3，B5，B6，B9，C1，C2）", "kind": "分班课程",
       "room": "", "roomOmitted": true, "teacher": "",
@@ -135,7 +151,7 @@ window.COURSE_DATA = {
     },
     {
       "id": "english-group1-thu", "weekday": 4,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "13:20", "end": "15:00",
       "name": "英语课（A，B1,B4,B7,B8）", "kind": "分班课程",
       "room": "", "roomOmitted": true, "teacher": "",
@@ -143,7 +159,7 @@ window.COURSE_DATA = {
     },
     {
       "id": "english-group2-thu", "weekday": 4,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "15:20", "end": "16:50",
       "name": "英语课（B2，B3，B5，B6，B9，C1，C2）", "kind": "分班课程",
       "room": "", "roomOmitted": true, "teacher": "",
@@ -151,63 +167,63 @@ window.COURSE_DATA = {
     },
     {
       "id": "morning-mon", "weekday": 1,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "morning-tue", "weekday": 2,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "morning-wed", "weekday": 3,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "morning-thu", "weekday": 4,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "morning-fri", "weekday": 5,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "morning-sat", "weekday": 6,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "morning-sun", "weekday": 7,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "07:30", "end": "08:00",
       "name": "早自习", "kind": "自习",
       "room": "一教404", "teacher": "", "note": ""
     },
     {
       "id": "chem-mon-theory", "weekday": 1,
-      "weeks": [13,14,15,17],
+      "weeks": [14,15,17],
       "start": "08:20", "end": "10:00",
       "name": "无机与分析化学B1", "kind": "理论",
       "room": "三教115", "teacher": "于淼", "note": ""
     },
     {
       "id": "chem-wed-theory", "weekday": 3,
-      "weeks": [13,14,15,17],
+      "weeks": [14,15,17],
       "start": "08:20", "end": "10:00",
       "name": "无机与分析化学B1", "kind": "理论",
       "room": "三教115", "teacher": "于淼", "note": ""
@@ -221,7 +237,7 @@ window.COURSE_DATA = {
     },
     {
       "id": "math-mon", "weekday": 1,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "10:20", "end": "12:00",
       "name": "高等数学A1", "kind": "理论",
       "room": "三教213", "teacher": "牛艳秋", "note": ""
@@ -235,49 +251,49 @@ window.COURSE_DATA = {
     },
     {
       "id": "sport-fri", "weekday": 5,
-      "weeks": [13,14,15,16],
+      "weeks": [14,15,16],
       "start": "10:20", "end": "12:00",
       "name": "体育1", "kind": "理论",
       "room": "第一田径场", "teacher": "贾远航", "note": ""
     },
     {
       "id": "chinese-mon", "weekday": 1,
-      "weeks": [13,14,15,16,17],
+      "weeks": [14,15,16,17],
       "start": "13:20", "end": "15:00",
       "name": "大学语文2", "kind": "理论",
       "room": "一教B105", "teacher": "贾晶", "note": ""
     },
     {
       "id": "math-tue", "weekday": 2,
-      "weeks": [13,14,15,16,17,18],
+      "weeks": [14,15,16,17,18],
       "start": "13:20", "end": "15:00",
       "name": "高等数学A1", "kind": "理论",
       "room": "三教213", "teacher": "牛艳秋", "note": ""
     },
     {
       "id": "ethics-fri", "weekday": 5,
-      "weeks": [13,14,15,16],
+      "weeks": [14,15,16],
       "start": "13:20", "end": "15:00",
       "name": "思想道德与法治", "kind": "理论",
       "room": "三教121", "teacher": "杜晓红", "note": ""
     },
     {
       "id": "ethics-tue", "weekday": 2,
-      "weeks": [13,14,15,16,17],
+      "weeks": [14,15,16,17],
       "start": "15:20", "end": "16:50",
       "name": "思想道德与法治", "kind": "理论",
       "room": "三教121", "teacher": "杜晓红", "note": ""
     },
     {
       "id": "ai-fri", "weekday": 5,
-      "weeks": [13,15],
+      "weeks": [15],
       "start": "15:20", "end": "16:50",
       "name": "人工智能导论", "kind": "理论",
       "room": "实验楼B420", "teacher": "张锦", "note": ""
     },
     {
       "id": "ai-sat", "weekday": 6,
-      "weeks": [13,14],
+      "weeks": [14],
       "start": "15:20", "end": "16:50",
       "name": "人工智能导论", "kind": "理论",
       "room": "实验楼B420", "teacher": "张锦", "note": ""
@@ -292,9 +308,7 @@ window.COURSE_DATA = {
     {
       "id": "ai-fri-evening-week14",
       "weekday": 5,
-      "weeks": [
-        14
-      ],
+      "weeks": [14],
       "start": "18:00",
       "end": "19:30",
       "name": "人工智能导论",
