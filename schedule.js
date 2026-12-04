@@ -7,7 +7,7 @@
 window.COURSE_DATA = {
   "className": "课程查询",
   "timezone": "Asia/Shanghai",
-  "updatedAt": "2026-12-01T17:02:04+08:00",
+  "updatedAt": "2026-12-04T11:55:04+08:00",
   "term": {
     "weekOneMonday": "2026-08-31",
     "firstPublishedWeek": 14,
@@ -272,7 +272,7 @@ window.COURSE_DATA = {
     },
     {
       "id": "ethics-fri", "weekday": 5,
-      "weeks": [14,15,16],
+      "weeks": [15,16],
       "start": "13:20", "end": "15:00",
       "name": "思想道德与法治", "kind": "理论",
       "room": "三教121", "teacher": "杜晓红", "note": ""
